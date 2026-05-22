@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Landing page responsiva em formato de convite digital para o aniversário de Jade em 28 de janeiro."
+    />
+    <title>Jade 28.01 | Convite de Aniversário</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" id="topo">
+        <div class="container header-inner">
+          <a class="brand" href="#inicio" aria-label="Voltar para o início">
+            <span class="brand-mark">J</span>
+            <span>Jade 28.01</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#evento">Evento</a>
+            <a href="#local">Local</a>
+            <a href="#presenca">Presença</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="inicio">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">Convite digital de aniversário</p>
+              <h1>Meu Aniversário</h1>
+              <p class="hero-subtitle">
+                Uma celebração especial para comemorar mais um ciclo de vida.
+              </p>
+
+              <div class="hero-highlights">
+                <div class="highlight-pill">
+                  <span class="highlight-label">Data</span>
+                  <strong>28 de janeiro</strong>
+                </div>
+                <div class="highlight-pill">
+                  <span class="highlight-label">História</span>
+                  <strong>Nascida em 1998</strong>
+                </div>
+              </div>
+
+              <p class="hero-quote">
+                Mais um ano, novas histórias e muitos motivos para celebrar.
+              </p>
+
+              <div class="hero-actions">
+                <a class="button button-primary" href="#local">Ver detalhes</a>
+                <a class="button button-secondary" href="#presenca">
+                  Confirmar presença
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div class="hero-card-glow"></div>
+              <p class="card-label">Save the date</p>
+              <h2>Jade 28.01</h2>
+              <p class="card-copy">
+                Um encontro delicado, alegre e cheio de significado para celebrar
+                a vida com quem faz parte dela.
+              </p>
+
+              <div class="invite-meta">
+                <div>
+                  <span>Próxima comemoração</span>
+                  <strong id="next-birthday-year">2027</strong>
+                </div>
+                <div>
+                  <span>Novo ciclo</span>
+                  <strong id="birthday-age">29 anos</strong>
+                </div>
+              </div>
+
+              <div class="mini-countdown">
+                <p>Contagem especial</p>
+                <strong id="countdown-target">28 de janeiro de 2027</strong>
+              </div>
+
+              <div class="confetti" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="countdown section" id="evento">
+          <div class="container">
+            <div class="section-heading centered">
+              <p class="eyebrow">Contagem regressiva</p>
+              <h2>Faltam poucos dias para a comemoração</h2>
+              <p class="section-text" id="countdown-summary">
+                Contagem para 28 de janeiro.
+              </p>
+            </div>
+
+            <div class="countdown-grid" aria-live="polite">
+              <article class="countdown-card">
+                <span id="days">00</span>
+                <p>Dias</p>
+              </article>
+              <article class="countdown-card">
+                <span id="hours">00</span>
+                <p>Horas</p>
+              </article>
+              <article class="countdown-card">
+                <span id="minutes">00</span>
+                <p>Minutos</p>
+              </article>
+              <article class="countdown-card">
+                <span id="seconds">00</span>
+                <p>Segundos</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="about section" id="sobre">
+          <div class="container">
+            <div class="section-heading">
+              <p class="eyebrow">Sobre a comemoração</p>
+              <h2>Sobre esse dia especial</h2>
+              <p class="section-text">
+                O dia 28 de janeiro marca o início de mais um ciclo, uma data
+                para celebrar a vida, os aprendizados, as conquistas e as
+                pessoas que tornam a caminhada mais bonita.
+              </p>
+            </div>
+
+            <div class="feature-grid">
+              <article class="feature-card">
+                <span class="feature-icon">✨</span>
+                <h3>Celebrar a vida</h3>
+                <p>
+                  Um momento para agradecer pelas experiências vividas e pelas
+                  novas histórias que ainda estão por vir.
+                </p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-icon">🥂</span>
+                <h3>Reunir pessoas especiais</h3>
+                <p>
+                  A comemoração fica ainda melhor quando compartilhada com quem
+                  faz parte da nossa trajetória.
+                </p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-icon">🌷</span>
+                <h3>Começar um novo ciclo</h3>
+                <p>
+                  Cada aniversário representa uma nova fase, cheia de sonhos,
+                  planos e possibilidades.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="details section" id="local">
+          <div class="container">
+            <div class="section-heading centered">
+              <p class="eyebrow">Detalhes do evento</p>
+              <h2>Um convite em clima de celebração</h2>
+            </div>
+
+            <div class="details-grid">
+              <article class="detail-card">
+                <span class="detail-label">Data</span>
+                <h3>28 de janeiro</h3>
+              </article>
+              <article class="detail-card">
+                <span class="detail-label">Horário</span>
+                <h3>A definir</h3>
+              </article>
+              <article class="detail-card">
+                <span class="detail-label">Local</span>
+                <h3>A definir</h3>
+              </article>
+              <article class="detail-card">
+                <span class="detail-label">Dress code</span>
+                <h3>Livre, mas venha confortável para comemorar.</h3>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="timeline section" id="linha-do-tempo">
+          <div class="container">
+            <div class="section-heading">
+              <p class="eyebrow">Memórias e futuro</p>
+              <h2>Minha linha do tempo</h2>
+            </div>
+
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="timeline-year">1998</span>
+                <div>
+                  <h3>O começo</h3>
+                  <p>O ano em que tudo começou.</p>
+                </div>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-year">28 de janeiro</span>
+                <div>
+                  <h3>Meu dia</h3>
+                  <p>A data escolhida pelo destino para celebrar minha vida.</p>
+                </div>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-year">Hoje</span>
+                <div>
+                  <h3>Novo ciclo</h3>
+                  <p>
+                    Um momento para olhar com carinho para o caminho percorrido e
+                    seguir em frente com novos sonhos.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="gallery section" id="galeria">
+          <div class="container">
+            <div class="section-heading centered">
+              <p class="eyebrow">Atmosfera da festa</p>
+              <h2>Uma celebração cheia de detalhes</h2>
+              <p class="section-text">
+                Como não há imagens no projeto, os cards visuais usam ícones e
+                composições em CSS para representar o clima da festa.
+              </p>
+            </div>
+
+            <div class="gallery-grid">
+              <article class="gallery-card">
+                <span class="gallery-icon">🎂</span>
+                <h3>Bolo de aniversário</h3>
+              </article>
+              <article class="gallery-card">
+                <span class="gallery-icon">🎈</span>
+                <h3>Balões</h3>
+              </article>
+              <article class="gallery-card">
+                <span class="gallery-icon">🥂</span>
+                <h3>Brinde</h3>
+              </article>
+              <article class="gallery-card">
+                <span class="gallery-icon">💐</span>
+                <h3>Flores</h3>
+              </article>
+              <article class="gallery-card">
+                <span class="gallery-icon">✨</span>
+                <h3>Luzes de festa</h3>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="rsvp section" id="presenca">
+          <div class="container">
+            <div class="rsvp-card">
+              <p class="eyebrow">Confirmação de presença</p>
+              <h2>Vamos celebrar juntos?</h2>
+              <p>
+                Sua presença tornará esse momento ainda mais especial.
+              </p>
+              <a class="button button-primary" href="#">Confirmar presença</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <strong>Jade 28.01</strong>
+          <p>
+            Landing page de evento desenvolvida com HTML, CSS e JavaScript, com
+            foco em responsividade.
+          </p>
+          <span>• HTML • CSS • JavaScript • Responsividade</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
